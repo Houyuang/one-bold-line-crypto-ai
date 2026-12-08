@@ -1,9 +1,9 @@
 # One Bold Line: Crypto and AI Predictions for 2027
+[![make.fun · u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/Houyuang/one-bold-line-crypto-ai/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/Houyuang/one-bold-line-crypto-ai/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
 
-[![Entry](https://img.shields.io/badge/entry-one%20bold%20line-blue)](https://github.com/Houyuang/one-bold-line-crypto-ai)
-[![Gate](https://img.shields.io/badge/gate-140%20chars%20%2F%20200%20max-brightgreen)](https://github.com/Houyuang/one-bold-line-crypto-ai)
-[![Node](https://img.shields.io/badge/node-stdlib%20only-brightgreen)](https://github.com/Houyuang/one-bold-line-crypto-ai)
-[![License](https://img.shields.io/badge/license-MIT-blue)](https://github.com/Houyuang/one-bold-line-crypto-ai)
+
 
 Entry for make.fun pool `u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e`
 ("One Bold Line: Crypto and AI Predictions for 2027").
